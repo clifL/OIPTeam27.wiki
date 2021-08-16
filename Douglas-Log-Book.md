@@ -16,5 +16,11 @@ Things to do
 - Syringes will lay flat in the basin, will not need to arrange nicely
 
 2nd Design Concept
+- Implement a tray(?) to slot the syringes in
+- Tray will pivot on edge of basin 
+hard to explain in words
+
+Most effective way to dry a syringe research
+- 
 
 ## Day 2 (17 Aug)
