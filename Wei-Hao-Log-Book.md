@@ -1,5 +1,5 @@
 # Week 1
-## Day 1
+## Day 1 (16 Aug)
 ### 1. Research on various kind of syringes and their properties
 ### 2. Getting started with the proposal
 ### 3. Research on the efficiency between stirring verse water pump for cleaning of syringes
