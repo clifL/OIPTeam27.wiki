@@ -2,7 +2,7 @@
 * [Home](https://github.com/clifL/OIPTeam27/wiki)
 
 # Log Book
-[Liang Wei Hao](https://github.com/clifL/OIPTeam27/wiki/Wei-Hao-Log-Book)
+[Liang Wei Hao, Clif](https://github.com/clifL/OIPTeam27/wiki/Wei-Hao-Log-Book)
 
 [Ryan Chai](https://github.com/clifL/OIPTeam27/wiki/Ryan-Chai-Log-Book)
 
