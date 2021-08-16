@@ -20,7 +20,7 @@ Things to do
 - Tray will pivot on edge of basin 
 hard to explain in words
 
-Most effective way to dry a syringe research
-- 
+## Most effective way to dry a syringe research
+- Based on research on drying clothing, between using heat or wind to dry clothes, wind is a better medium
 
 ## Day 2 (17 Aug)
