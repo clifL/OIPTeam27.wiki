@@ -1,5 +1,5 @@
 # Overview 
-* [Home]
+* [Home](https://github.com/clifL/OIPTeam27/wiki)
 
 # Log Book
 [Liang Wei Hao](https://github.com/clifL/OIPTeam27/wiki/Wei-Hao-Log-Book)
