@@ -4,4 +4,4 @@
 ### 2. Getting started with the proposal
 ### 3. Research on the efficiency between stirring verse water pump for cleaning of syringes
 
-## Day 1
+## Day 2
