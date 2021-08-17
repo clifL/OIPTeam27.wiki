@@ -17,4 +17,4 @@
 3. The team drafted out the gannt chart of the project timeline
 
 ### Task forward
-1. Team discussion on Tuesday in preparation of project review
+1. Consultation and finalizing of idea on wednesday
