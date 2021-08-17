@@ -18,6 +18,6 @@
 # Team weekly Retrospective
 
 # Meeting Minutes
-[Meeting Minutes](https://github.com/clifL/OIPTeam27/wiki/Meeting-Minutes)
+[Meeting Minutes](https://github.com/clifL/OIPTeam27/blob/main/Documents/Meeting%20Minutes.pdf)
 ## Consultation
 ## Team meeting
