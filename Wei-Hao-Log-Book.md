@@ -14,3 +14,4 @@
 1. Drafted project schedule (Gantt Chart)
 2. Presented storyboard
 3. Discussion on proposal
+4. The team picked the best two storyboards out of the five storyboards.
