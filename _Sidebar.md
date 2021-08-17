@@ -1,6 +1,8 @@
 # Overview 
 * [Home](https://github.com/clifL/OIPTeam27/wiki)
 
+# Concept Design
+
 # Log Book
 [Liang Wei Hao, Clif](https://github.com/clifL/OIPTeam27/wiki/Wei-Hao-Log-Book)
 
@@ -9,3 +11,7 @@
 [Shaw](https://github.com/clifL/OIPTeam27/wiki/Shaw-Log-Book)
 
 [Douglas](https://github.com/clifL/OIPTeam27/wiki/Douglas-Log-Book)
+
+# Meeting Minutes
+## Consultation
+## Team meeting
