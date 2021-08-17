@@ -1,1 +1,0 @@
-Please click [here] (https://github.com/clifL/OIPTeam27/blob/main/Documents/Meeting%20Minutes.docx)to view the meeting minutes.
