@@ -3,6 +3,8 @@
 
 # Concept Design
 
+# Timeline Plan
+
 # Log Book
 [Liang Wei Hao, Clif](https://github.com/clifL/OIPTeam27/wiki/Wei-Hao-Log-Book)
 
@@ -11,6 +13,8 @@
 [Shaw](https://github.com/clifL/OIPTeam27/wiki/Shaw-Log-Book)
 
 [Douglas](https://github.com/clifL/OIPTeam27/wiki/Douglas-Log-Book)
+
+# Team weekly Retrospective
 
 # Meeting Minutes
 ## Consultation
