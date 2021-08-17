@@ -2,7 +2,7 @@
 * [Home](https://github.com/clifL/OIPTeam27/wiki)
 
 # Concept Design
-
+[Research](https://github.com/clifL/OIPTeam27/wiki/Team-Research)
 
 # Timeline Plan
 
