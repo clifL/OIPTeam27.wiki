@@ -57,4 +57,12 @@ In the drying phase, a servo motor is taught to be put in place for draining wat
 
 ![](https://user-images.githubusercontent.com/70925767/129922219-8704d81a-b867-4871-af87-5dfe65565dee.png)
 
-A 3D image view of the product created by our teammate shaw. This picture would depict how the product will look like realistically. 
+A 3D image view of the product created by our teammate shaw. This picture would depict how the product will look realistically. 
+
+3. Consultation with UOG prof regarding the concept design
+> * Look into more details on the realistic placement of the sensors and object in the concept
+> * Consideration of not relying on just 1 box and may further expand on ideas
+
+### Task forward
+* Further research such as how the team can approach the project
+* Further thoughts and discussion on the concept of the project
