@@ -43,3 +43,18 @@
 2. Finalization of concept
 > * The team revamped the concept and made improvements that met the QFD expectation
 
+![](https://user-images.githubusercontent.com/70925767/129922216-a9ab33f9-6916-4af3-a6c0-ac6f5ad93b26.png)
+
+In a top-down view of the concept, the number of syringes catered for is at least 25 and each syringe will be placed upright. The oval shape is for the syringe to be slotted in to be kept in place for washing, similarly for the circle which is for the plunger. In the middle, the top depicts the ultrasonic washer, the star depicts the mechanical spinner and the bottom depicts the water heater. Water flowing in can be heated up so as to sterilize the syringe together while washing.
+
+![](https://user-images.githubusercontent.com/70925767/129922227-9a4361e3-3b64-4270-8141-807562231174.png)
+
+In the washing phase of the product, a manual tap will be switch on for water flow. MCU will be placed outside, more concept development will be discussed among the team to find the ideal location for the placement of MCU. The most bottom right of the picture will depict a nob which when removed, water will be drained out. A switch will be used to enter the washing mode. 
+
+![](https://user-images.githubusercontent.com/70925767/129922221-5ceb5b72-9fc3-4943-b9a6-e34cbe9fe659.png)
+
+In the drying phase, a servo motor is taught to be put in place for draining water and opening an opening to air the product more effectively.
+
+![](https://user-images.githubusercontent.com/70925767/129922219-8704d81a-b867-4871-af87-5dfe65565dee.png)
+
+A 3D image view of the product created by our teammate shaw. This picture would depict how the product will look like realistically. 
