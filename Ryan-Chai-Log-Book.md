@@ -29,7 +29,7 @@
 
 > 30mins or less for 25 syringes (Washing)
 > * For insurance of the cleanliness of the products, the team had decided to use both ultrasonic cleaner and magnetic stirrer 
-> * **Justification** From the information available, 25 syringes are expected to be  wash for each cycle
+> * **Justification** From the information available, in each cycle, 25 syringes are expected to be wash
 
 > Safe to touch, temperature below 48 degrees celsius (Safety Consideration)
 > * LED indicator for signaling the product is unsafe to be touch
@@ -41,3 +41,5 @@
 > * **Justification** Based on WHO (world health organization), bacterial can be rapidly eliminated at a temperature of 65 Degrees Celcius
 
 2. Finalization of concept
+> * The team revamped the concept and made improvements that met the QFD expectation
+
