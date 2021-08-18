@@ -17,6 +17,7 @@
 4. The team picked the best two storyboards out of the five storyboards.
 
 ## Day 3 (18 Aug)
+### Deliverables
 1. Conduct quality function deployment
 2. Finalise on the selected design
 3. Discussion with Professors on needfindings
