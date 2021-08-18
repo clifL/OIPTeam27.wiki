@@ -38,4 +38,6 @@
 
 > Above 65 degrees celsius in the product (Sterilisation)
 > * Temperature steam/water to be between 65 Degrees Celcius to 100 Degrees Celcius
-> * **Justification** Based on WHO (world health organisation), bacterial can be rapidly eliminated at a temperature of 65 degree celsius
+> * **Justification** Based on WHO (world health organization), bacterial can be rapidly eliminated at a temperature of 65 Degrees Celcius
+
+2. Finalization of concept
