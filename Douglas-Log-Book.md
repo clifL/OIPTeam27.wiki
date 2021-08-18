@@ -28,3 +28,13 @@ hard to explain in words
 
 A meeting was done to discuss design concepts, and research done on certain topics.
 Topics are: 
+1. Methods of killing of bacteria
+2. Efficiency of washing syringes
+3. Efficiency of drying syringes
+4. Researching current constraints at the nursing home
+5. Smart Features to implement
+
+Concepts developed by everyone was showcased and then discussion was had to choose the concept that would be more viable. 
+
+## Day 3 (18 Aug)
+
