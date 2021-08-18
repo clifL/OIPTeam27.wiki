@@ -1,5 +1,6 @@
+"Comprehensive repository of notes on research and development, together with experimental results and other data, maintained throughout the project."
+
 # Week 1
-"comprehensive repository of notes on research and development, together with experimental results and other data, maintained throughout the project."
 ## Day 1 (16 Aug)
 
 ### Deliverables
