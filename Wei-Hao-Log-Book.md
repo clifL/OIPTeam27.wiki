@@ -35,4 +35,4 @@
 ### Gathering found
 1. Device is safe to touch when temperature is below 48 degrees.
 2. Based on WHO (world health organisation), bacterial can be rapidly eliminated at a temperature of 65 degree celsius and above.
-3. There is a total of 25 patients in the nursing home from the given powerpoint slides.
+3. There is a total of 25 patients in the nursing home from the given slides (NGT_Nursingexample_compressed.pdf).
