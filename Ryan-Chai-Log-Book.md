@@ -21,7 +21,7 @@
 
 ## Day 3 (18 Aug)
 ### Summary
-1. The team discussed and conducted quality function deployment (QFD) that falls under need specification
+**1. The team discussed and conducted quality function deployment (QFD) that falls under need specification**
 > 1 hour or less for 25 syringes (Drying)
 > * Consideration of using USB fan to regular the air in the product
 > * Making use of a heater to regulate the internal of the product
@@ -40,7 +40,7 @@
 > * Temperature steam/water to be between 65 Degrees Celcius to 100 Degrees Celcius
 > * **Justification** Based on WHO (world health organization), bacterial can be rapidly eliminated at a temperature of 65 Degrees Celcius
 
-2. Finalization of concept
+**2. Finalization of concept**
 > * The team revamped the concept and made improvements that met the QFD expectation
 
 ![](https://user-images.githubusercontent.com/70925767/129922216-a9ab33f9-6916-4af3-a6c0-ac6f5ad93b26.png)
@@ -59,7 +59,7 @@ In the drying phase, a servo motor is taught to be put in place for draining wat
 
 A 3D image view of the product created by our teammate shaw. This picture would depict how the product will look realistically. 
 
-3. Consultation with UOG prof regarding the concept design
+**3. Consultation with UOG prof regarding the concept design**
 > * Look into more details on the realistic placement of the sensors and object in the concept
 > * Consideration of not relying on just 1 box and may further expand on ideas
 
