@@ -19,25 +19,53 @@ Things to do
 2nd Design Concept
 - Implement a tray(?) to slot the syringes in
 - Tray will pivot on edge of the basin 
-hard to explain in words
+![](https://cdn.discordapp.com/attachments/705761180643229699/876875869543608350/image0.jpg)
 
-## Most effective way to dry a syringe research
-- Based on research on drying clothing, between using heat or wind to dry clothes, the wind is a better medium
+### Research conducted
+- What is the most effective way to dry a syringe? (Placement of syringes, fan, temperature)
+
+Based on research on drying clothing, between using heat or wind to dry clothes, the wind is a better medium. But for optimal performance (fastest drying rate), the use of both will be ideal.
+
+- For vertical placement of syringes
+>Pros
+>>- Can make use of gravity to allow water droplets or particles to 'slide' off the syringes
+>>- Allow for more even drying rates between all syringes, depending on placement of drying mechanisms
+
+>Cons
+>>- Support is required to keep/hold the syringe upright, will reduce overall maximum capacity(maybe)
+
+- For horizontal placement of syringes
+>Pros
+>>- Larger maximum capacity, as syringes can be stacked on each other during drying process
+
+>Cons
+>>- Syringes may not be evenly dried due to stacking, depending on placement of drying mechanisms
+>>- Longer drying time as water might stagnate inside the syringes due to horizontal positioning
+
+- Differences between drying items with heat or wind
+>Based on scenario where items are dried solely using wind, or solely using heat.
+>> Water molecules have to absorb the thermal energy provided to begin to move, once they get enough energy, they will detach and go into the atmosphere as water vapor.
+>> For wind, the energy provided to move the molecules is provided by the displacement of air to the wind, which will be faster than heat.
+>> For optimum drying rate, both heat and wind can be used in conjunction to dry the syringes at a high rate than if either method was used alone.
+
+
 
 ## Day 2 (17 Aug)
 
-A meeting was done to discuss design concepts, and research done on certain topics.
+A meeting was done to discuss design concepts, and to present research done on certain topics.
+
 Topics are: 
 1. Methods of killing of bacteria
 2. Efficiency of washing syringes
-3. Efficiency of drying syringes
+3. Efficiency of drying syringes (the one i did in Day 1)
 4. Researching current constraints at the nursing home
 5. Smart Features to implement
 
 Concepts developed by everyone was showcased and then discussion was had to choose the concept that would be more viable. 
-5 Concepts were delivered, and 2 were chosen.
+5 Concepts were delivered, and 2 were chosen to propose to Professors during consultation the next day.
 
 A Gantt Chart was created to plan and track project progress.
+
 
 ## Day 3 (18 Aug)
 >Test
