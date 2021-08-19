@@ -18,7 +18,7 @@
 # Team weekly Retrospective
 
 # Project Schedule
-[Project Schedule](https://github.com/clifL/OIPTeam27/blob/main/Documents/Project%20Schedule.xltx)
+[Project Schedule](https://github.com/clifL/OIPTeam27/blob/main/Documents/Project%20Schedule.xlsx)
 
 # Meeting Minutes
 [Meeting Minutes](https://github.com/clifL/OIPTeam27/blob/main/Documents/Meeting%20Minutes.pdf)
