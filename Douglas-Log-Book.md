@@ -68,7 +68,18 @@ A Gantt Chart was created to plan and track project progress.
 
 
 ## Day 3 (18 Aug)
->Test
+
+Performed Quality Function Deployment to find out the needs of the target audience, what which specifications mattered more.
+
+Came to the conclusion of 4 main specifications to meet for our concept
+> 1 hour or less to dry 25 syringes
+
+> 30mins or less to wash 25 syringes
+
+> Must be safe for user, when user has contact with syringes, temperature must be below 48 degrees
+
+> Sterilisation can be conducted at a temperature of 65 degrees and above
+
 ## Day 4 (19 Aug)
 
 Is it a must to use Arduino in the prototype?
