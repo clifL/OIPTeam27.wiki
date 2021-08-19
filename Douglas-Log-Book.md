@@ -35,6 +35,9 @@ Topics are:
 5. Smart Features to implement
 
 Concepts developed by everyone was showcased and then discussion was had to choose the concept that would be more viable. 
+5 Concepts were delivered, and 2 were chosen.
+
+A Gantt Chart was created to plan and track project progress.
 
 ## Day 3 (18 Aug)
 
