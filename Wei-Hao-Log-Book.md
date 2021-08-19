@@ -23,7 +23,7 @@
 3. Discussion on proposal
 
 ### Gathering found
-1. The team internally picked the best two storyboards out of the five storyboards.
+1. The team internally picked the best two storyboards out of the five storyboards
 
 ## Day 3 (18 Aug)
 ### Deliverables
@@ -33,6 +33,22 @@
 4. Trying out on Telegram Notification - Python
 
 ### Gathering found
-1. Device is safe to touch when temperature is below 48 degrees.
-2. Based on WHO (world health organisation), bacterial can be rapidly eliminated at a temperature of 65 degree celsius and above.
-3. There is a total of 25 patients in the nursing home from the given slides (NGT_Nursingexample_compressed.pdf).
+1. Device is safe to touch when temperature is below 48 degrees
+2. Based on WHO (world health organisation), bacterial can be rapidly eliminated at a temperature of 65 degree celsius and above
+3. There is a total of 25 patients in the nursing home from the given slides (NGT_Nursingexample_compressed.pdf)
+
+## Day 4 (19 Aug)
+### Deliverables
+1. Presented findings and conducted discussion based on the answer received from the nursing staffs
+2. Scrapped off ultrasonic cleaner and magnetic stirrer approach due to "Gathering Found Point 3", team decided to adopt partitioning concept with water pump
+3. Crafted PowerPoint Slides for presentation on Day 05
+4. Updated quality function deployment document and the user requirements
+5. The team updated the 2D & 3D design of the device
+6. Estimated dimension of the device
+7. Estimated the cost of implementing the device between the given equipments and the ideal equipments
+
+### Gathering found
+1. Nursing staff prefer to be notified by phone text message once the washing process is completed
+2. Milk feeds, crushed medications, liquids are inserted into the syringe, there are no large particles
+3. Nursing staff usually wash/rinse syringes separately due to infection control practices/policies in the hospital
+4. The nursing staff will want the cost to below a baby bottle sanitizer
