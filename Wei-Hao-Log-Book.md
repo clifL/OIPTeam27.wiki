@@ -43,9 +43,9 @@
 2. Scrapped off ultrasonic cleaner and magnetic stirrer approach due to "Gathering Found Point 3", team decided to adopt partitioning concept with water pump
 3. Crafted PowerPoint Slides for presentation on Day 05
 4. Updated quality function deployment document and the user requirements
-5. The team updated the 2D & 3D design of the device
-6. Estimated dimension of the device
-7. Estimated the cost of implementing the device between the given equipments and the ideal equipments
+5. The team updated the 2D & 3D design of the prototype
+6. The team estimated the dimension of the prototype
+7. The team estimated the cost of implementing the prototype between the given equipments and the ideal equipments
 
 ### Gathering found
 1. Nursing staff prefer to be notified by phone text message once the washing process is completed
