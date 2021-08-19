@@ -40,7 +40,7 @@ Concepts developed by everyone was showcased and then discussion was had to choo
 A Gantt Chart was created to plan and track project progress.
 
 ## Day 3 (18 Aug)
-
+>Test
 ## Day 4 (19 Aug)
 
 Is it a must to use Arduino in the prototype?
