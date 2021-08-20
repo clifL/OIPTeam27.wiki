@@ -62,3 +62,4 @@
 ### Gathering found
 1. After careful analysis, the team decided to drop camera component as it is good to have but not essential for a MVP product
 2. Changes of touchscreen from 2.8inch model to another model. As the 2.8inch model will take up all the pins. Leaving no pins for servomotor and humidity sensor
+3. Humidity sensor will give random data at times. Need remove outliners and getting the median data
