@@ -103,8 +103,11 @@ Concept design in 3D. Special thanks to shaw!
 
 ![](https://user-images.githubusercontent.com/70925767/130272555-96b01cca-b30a-4209-9b9a-f48d989147b9.JPG)
 
+**6. Presentation slides are done in preparation for friday's consultation**
+
 ### Task forward
-1. 
+1. Getting started on Lit review by researching relevant topics
+2. Preparation for SIT consultation
 
 ## Day 5 (20 Aug)
 ### Summary
