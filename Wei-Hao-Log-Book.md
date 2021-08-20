@@ -52,3 +52,13 @@
 2. Milk feeds, crushed medications, liquids are inserted into the syringe, there are no large particles
 3. Nursing staff usually wash/rinse syringes separately due to infection control practices/policies in the hospital
 4. The nursing staff will want the cost to below a baby bottle sanitizer
+
+## Day 5 (20 Aug)
+### Deliverables
+1. Market Research
+2. Lit Review from Darmady, et al article
+3. Linked humidity sensor to RPi
+
+### Gathering found
+1. After careful analysis, the team decided to drop camera component as it is good to have but not essential for a MVP product
+2. Changes of touchscreen from 2.8inch model to another model. As the 2.8inch model will take up all the pins. Leaving no pins for servomotor and humidity sensor
