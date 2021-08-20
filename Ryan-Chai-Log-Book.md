@@ -69,7 +69,39 @@ A 3D image view of the product created by our teammate shaw. This picture would 
 
 ## Day 4 (19 Aug)
 ### Summary
-1. 
+**1. The team shared some key points answered by the nuse.**
+
+![](https://user-images.githubusercontent.com/70925767/130272556-b3b2d310-3c33-471e-93e8-36f47c5d6e18.JPG)
+
+After much consideration, the team has decided on 6.
+
+![](https://user-images.githubusercontent.com/70925767/130272535-860c5b0a-bbf7-4979-a198-a82d3b135805.JPG)
+
+This point is very important and the team takes this point very seriously. Hence some adjustment to the concept is necessary. The team has decided that each syringe should not be cross-contaminated hence, the ultrasonic washer and magnetic spinner are removed from the concept design.
+
+**2. QFD updates**
+
+![](https://user-images.githubusercontent.com/70925767/130272544-43d49146-0d76-4d07-9f81-8a5c4c60a2a5.JPG)
+
+![](https://user-images.githubusercontent.com/70925767/130272546-b8bee0b1-b896-4ce4-99a5-144bf4219016.JPG)
+
+Based on the new priorities, the team has adjusted the top QFD accordingly.
+
+**3. Revamped design of concept done by the team**
+
+![](https://user-images.githubusercontent.com/70925767/130272548-c68ab995-6c6e-4156-a212-f0b3b7f27ef5.JPG)
+
+![](https://user-images.githubusercontent.com/70925767/130272552-30310e62-a698-48e9-9e72-062dfcb5da58.JPG)
+
+Concept design in 3D. Special thanks to shaw!
+
+**4. The team have roughly estimated the cost of the production for this concept**
+
+![](https://user-images.githubusercontent.com/70925767/130272553-e25fc3ba-23bd-4e2c-97c5-0e46cb28b17d.JPG)
+
+**5. The team also put much thought into estimating the minimum required dimension**
+
+![](https://user-images.githubusercontent.com/70925767/130272555-96b01cca-b30a-4209-9b9a-f48d989147b9.JPG)
 
 ### Task forward
 1. 
