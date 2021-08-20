@@ -66,3 +66,17 @@ A 3D image view of the product created by our teammate shaw. This picture would 
 ### Task forward
 * Further research such as how the team can approach the project
 * Further thoughts and discussion on the concept of the project
+
+## Day 4 (19 Aug)
+### Summary
+1. 
+
+### Task forward
+1. 
+
+## Day 5 (20 Aug)
+### Summary
+1. 
+
+### Task forward
+1. 
