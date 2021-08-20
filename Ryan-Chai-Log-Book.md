@@ -103,7 +103,7 @@ Concept design in 3D. Special thanks to shaw!
 
 ![](https://user-images.githubusercontent.com/70925767/130272555-96b01cca-b30a-4209-9b9a-f48d989147b9.JPG)
 
-**6. Presentation slides are done in preparation for friday's consultation**
+**6. Presentation slides are done in preparation for Friday's consultation**
 
 ### Task forward
 1. Getting started on Lit review by researching relevant topics
@@ -111,7 +111,10 @@ Concept design in 3D. Special thanks to shaw!
 
 ## Day 5 (20 Aug)
 ### Summary
-1. 
-
+1. Presentation was met with praised and some feedback was given to propel the team forward.
+> * The team will have to get the smaller components to start working and prepare a short video of each working component
+> * More thoughts will be required into machine learning, such as e.g. if the nurse really needs it and how the team's machine learning is able to meet the objective.
+2. Successfully mounted display on raspberry pi and researched on UI development
 ### Task forward
-1. 
+1. Concept design and ideal UI display for raspberry pi
+2. More discussion and thoughts on the needs of machine learning.
