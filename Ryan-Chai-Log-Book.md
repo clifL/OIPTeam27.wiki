@@ -118,3 +118,20 @@ Concept design in 3D. Special thanks to shaw!
 ### Task forward
 1. Concept design and ideal UI display for raspberry pi
 2. More discussion and thoughts on the needs of machine learning.
+
+## Day 6 (23 Aug)
+### Summary
+1. Presentation with SIT Prof
+> * Team have done a lot however, the team should articulate it out so as to not short change ourselves
+> * Proceed on and plan out storyboard in preparation for 25th Aug presentation
+> * Each component should be completed as soon as possible and proceed on with the integration
+> * Machine learning can not be included. However, the team should show how the product could clean efficiently
+2. Presentation with Glasgow Prof
+> * The team could justify in plain text choosing a heated fan (hairdryer) over UV light
+> * Consider lowering the cost further and how to do it
+> * Further expand on the thoughts regarding electronics and the sensors needed
+> * **Notes** The team has actually done all the research. However, we just did not share regarding it. We are hardworking but not very good at selling ourselves
+3. UI design
+### Task forward
+1. Concept design and ideal UI display for raspberry pi
+2. More discussion and thoughts on the needs of machine learning.
