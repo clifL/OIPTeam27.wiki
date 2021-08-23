@@ -137,16 +137,16 @@ Concept design in 3D. Special thanks to shaw!
 
 > * Colors and text were decided to be huge for easy understanding and pressing
 > * Colors were to be bright and distinct, for easier use of the control panel
-> * Added status message for user to be aware of the cleaning stage
-> * Added countdown timer for user to be aware of the remaining cleaning time
+> * Added status message for the user to be aware of the cleaning stage
+> * Added countdown timer for a user to be aware of the remaining cleaning time
 > * The team decided to have more functioning buttons as we want to provide the nurse with more control over the cleaning and drying process
 > * **Start** the button to start washing before proceeding on with drying [Green] -> universal color for go
-> * **Stop** the button to stop and reset the entire washing / drying process [red] -> universal color for stop
+> * **Stop** the button to stop and reset the entire washing/drying process [red] -> universal color for stop
 > * **Continue** the button to continue after the current process is pause by user [teal] -> closest color to green, universal color for continue (almost green), color is unique and distinct
 > * **Pause** the button to pause current stage of washing / drying [brown] -> closest color to red, universal color for stop (almost red), color is unique and distinct
-> * **Extra Washing** the button to add extra time on washing (the exact time added will be decided by the team again) [blue] -> blue symbolise water in many regards
-> * **Extra Drying** the button to add extra time on drying (the exact time added will be decided by the team again) [orange] -> symbolise heat, desert, dryness
+> * **Extra Washing** the button to add extra time on washing (the exact time added will be decided by the team again) [blue] -> blue symbolizes water in many regards
+> * **Extra Drying** the button to add extra time on drying (the exact time added will be decided by the team again) [orange] -> symbolize the heat, desert, dryness
 
 ### Task forward
-1. Concept design and ideal UI display for raspberry pi
-2. More discussion and thoughts on the needs of machine learning.
+1. Completion of UI, by adding a progress bar
+2. Integration of components
