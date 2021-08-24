@@ -63,3 +63,14 @@
 1. After careful analysis, the team decided to drop camera component as it is good to have but not essential for a MVP product
 2. Changes of touchscreen from 2.8inch model to another model. As the 2.8inch model will take up all the pins. Leaving no pins for servomotor and humidity sensor
 3. Humidity sensor will give random data at times. Need remove outliners and getting the median data
+
+# Week 1
+## Day 6 (23 Aug)
+### Deliverables
+1. Magnetic Reed Switch
+2. Thoughts on justification for ML, Price, Safety and Figures
+
+
+## Day 6 (23 Aug)
+### Deliverables
+1. ML usage of three features (Humidity, Temperature and Elapsed Time) produce output of fan speed and whether if the syringes are dry.
