@@ -71,6 +71,6 @@
 2. Thoughts on justification for ML, Price, Safety and Figures
 
 
-## Day 6 (23 Aug)
+## Day 6 (24 Aug)
 ### Deliverables
 1. ML usage of three features (Humidity, Temperature and Elapsed Time) produce output of fan speed and whether if the syringes are dry.
