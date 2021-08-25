@@ -150,3 +150,14 @@ Concept design in 3D. Special thanks to shaw!
 ### Task forward
 1. Completion of UI, by adding a progress bar
 2. Integration of components
+
+## Day 7 (24 Aug)
+### Summary
+1. Machine learning progress
+> * The team wanted to do traditional and conventional machine learning
+> * The whole aim is to gather data that is readily available and make use of the resources available to the team
+> * Data gathered would include, temperature, timestamp (in seconds), humidity, and dry or not dry status
+> * This data is gathered by using a hairdryer (staying true to our design concept) and blowing it into a wet syringe and note down the timing
+
+**Example of the dataset gathered**
+
