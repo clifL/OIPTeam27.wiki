@@ -69,8 +69,23 @@
 ### Deliverables
 1. Magnetic Reed Switch
 2. Thoughts on justification for ML, Price, Safety and Figures
+3. Linked up servomotor with RPi
 
+### Gathering found
+1. Magnetic reed switch is a better solution in replacement for the infrared or ultrasonic sensor in detecting the door status.
 
-## Day 6 (24 Aug)
+## Day 7 (24 Aug)
 ### Deliverables
-1. ML usage of three features (Humidity, Temperature and Elapsed Time) produce output of fan speed and whether if the syringes are dry.
+1. Gathered training and testing data from the initial plastic prototype
+2. ML usage of three features (Humidity, Temperature and Elapsed Time) produce output of fan speed and whether if the syringes are dry.
+3. Saving of machine learning model via pickle library
+4. Wrap around of machine learning model to function
+
+## Day 8 (25 Aug)
+### Deliverables
+1. Linked up magnetic reed switch
+2. Linked up relay module (Software side)
+3. Merging of software components
+
+### Gathering found
+1. There is a need for usage of interruption concept with the magnetic reed switch, in the event if the user opens the door knot, it should cease all activities (Drying, washing...etc.)
