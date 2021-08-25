@@ -161,3 +161,31 @@ Concept design in 3D. Special thanks to shaw!
 
 **Example of the dataset gathered**
 
+![](https://user-images.githubusercontent.com/70925767/130806246-57ecdf04-2c1e-436a-b1b2-2102513fe96f.JPG)
+
+2. Machine learning model
+> * The team decided on supervise model, as the team felt that due to the plentiful and ease of gathering data, it was not difficult to achieve input and output from our dataset
+> * The team tried using Linear regression (y=mx + c), however as shown below figure, the straight line is not very well define despite the sample data and comparison of time against humidity. 
+
+![](https://user-images.githubusercontent.com/70925767/130806823-dabd2565-4cea-434c-a663-95d26bcbcc41.JPG)
+
+> * The team tried using multiple regression for machine learning. However, the output returned would be the percentage of more than 0 or more than 1.
+
+> * With some ideas and trying out, the team reaches a conclusion that the team hopes to achieve an output by the machine learning of either a clear 0 or clear 1. This is when the team decided to use SVM linear.
+
+3. SVM model
+> * The model shows promising results with high accuracy. 
+
+![](https://user-images.githubusercontent.com/70925767/130807969-743ee26a-a48b-4c98-a76f-a39533997b88.jpg)
+
+The team uses temperature and humidity features against is_dry, this would achieve more than 96% accuracy, 97% for both precision and recall.
+
+![](https://user-images.githubusercontent.com/70925767/130807962-700b28ea-33da-4c8e-97a6-19e20ad7bacf.jpg)
+
+When the team uses temperature, humidity, and elapsed time (seconds), the ML is able to achieve 100% accuracy for all. 
+
+This would mean that our ML could return very clear and distinct results (dry or not dry) based on the input.
+
+### Task forward
+1. Further expanding of ML
+
