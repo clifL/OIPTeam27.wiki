@@ -189,3 +189,11 @@ This would mean that our ML could return very clear and distinct results (dry or
 ### Task forward
 1. Further expanding of ML
 
+## Day 8 (25 Aug)
+### Summary
+1. Meeting with SIT prof
+> * The team were met with praise due to the novelty of the team concept
+> * The team were told to get started and prepare for the complete integration of the product
+
+### Task forward
+1. Integration of the project
