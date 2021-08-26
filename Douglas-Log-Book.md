@@ -85,3 +85,35 @@ Came to the conclusion of 4 main specifications to meet for our concept
 Is it a must to use Arduino in the prototype?
 
 ## Day 5 (20 Aug)
+
+## Day 6 (21 Aug)
+
+Headed down to Sim Lim Tower to procure components needed for the project
+
+Components obtained:
+> 12V Relay
+
+> 12V, 5A AC to DC Power supply
+
+> DC barrel jack adapter
+
+> Water fittings for 10mm rubber hose
+
+## Day 7 (22 Aug)
+
+Started testing water pump and hose to confirm the viability of the concept.
+
+The first test was done by powering up the pump with a 9v battery to ensure it was functional, and to test the flow rate of the pump.
+![](https://cdn.discordapp.com/attachments/880292431545925712/880292909138731079/Screenshot2.jpg)
+
+Next, to check the feasibility of the concept, an attempt was made to create slits in the hoses to mimic the concept but did not have the required precise tools at home needed to perform this action. Hence, decided to use a soldering iron to create holes in the hose to perform the same function as our concept. 
+
+The next test was done by connecting up the fittings and hoses to the water pump and powering the pump with a 9v battery to see the results.
+![](https://cdn.discordapp.com/attachments/880292431545925712/880292535409459270/20210822_164252.jpg)
+
+
+
+
+# Week 2
+## Day 8
+
