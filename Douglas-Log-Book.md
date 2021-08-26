@@ -82,7 +82,9 @@ Came to the conclusion of 4 main specifications to meet for our concept
 
 ## Day 4 (19 Aug)
 
-Is it a must to use Arduino in the prototype?
+Came to the decision to only use the Raspberry Pi in the concept, as all functions determined in the QFD can be accomplished using the Raspberry Pi. This will save costs as there is no need to run 2 microcontrollers concurrently.
+
+Due to updated information obtained from Q&A by nurses, the team updated QFD and subsequently the concept one final time to emphasize on cleaning separately, with syringes in their own separate 'compartments'
 
 ## Day 5 (20 Aug)
 
