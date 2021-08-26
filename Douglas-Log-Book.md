@@ -111,9 +111,10 @@ Next, to check the feasibility of the concept, an attempt was made to create sli
 The next test was done by connecting up the fittings and hoses to the water pump and powering the pump with a 9v battery to see the results.
 ![](https://cdn.discordapp.com/attachments/880292431545925712/880292535409459270/20210822_164252.jpg)
 
-
+Came to the conclusion that a stronger pump would be required if we were to wash 6 syringes at once, but for the hard prototype, this would be sufficient.
 
 
 # Week 2
-## Day 8
+## Day 8 (23 Aug) 
 
+Started working on circuit schematic for the electronic components.
