@@ -89,6 +89,10 @@ Due to updated information obtained from Q&A by nurses, the team updated QFD and
 
 ## Day 5 (20 Aug)
 
+Market research was conducted on products in this segment.
+
+
+
 ## Day 6 (21 Aug)
 
 Headed down to Sim Lim Tower to procure components needed for the project
