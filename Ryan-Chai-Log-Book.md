@@ -202,14 +202,41 @@ This would mean that our ML could return very clear and distinct results (dry or
 ### Summary
 1. Sawing of the acrylic board and fixing up the hard prototype 
 
+![](https://user-images.githubusercontent.com/70925767/131252613-c5dd4881-b3e7-4949-9cd6-0584c7ecac5a.jpg)
+
 ### Task forward
 1. Completion of hard prototype
 
 ## Day 10 (27 Aug)
 ### Summary
-1. Assembling the hard prototype
-> * 
-> * 
+The hard prototype is up and test runs are being done
+
+**Washing**
+
+![](https://user-images.githubusercontent.com/70925767/131252933-6311aee9-bc18-4a7f-8e4b-6a796fa86577.jpg)
+
+> * Milo mixed with water and corn starch are used in the syringe
+> * Washing is done effectively
+> * Estimated time approximately 3mins
+
+**Drying**
+
+![](https://user-images.githubusercontent.com/70925767/131252936-37767b17-3357-4e0e-847e-e92e36d8c963.png)
+
+![](https://user-images.githubusercontent.com/70925767/131252934-61f54f48-2164-4405-ae85-39b37dad9b05.png)
+
+> * Simulation of drying is done with the hard prototype
+> * Controlled setting environment
+> * Syringe is done after around 12 to 15mins
+> * Data are collected for machine learning
+> * With the lowest setting, the syringe can manage to hit 65 degrees Celcius for the killing of bacterial. However, due to hot glue melting, the hair dryer (heated fan) is switched off.
+
+**Machine learning**
+
+![](https://user-images.githubusercontent.com/70925767/131252929-0ba39713-8606-420e-9493-43398b223bce.png)
+
+> * Data are collected from the hard prototype and server as the data and baseline for the machine learning
 
 ### Task forward
-1. 
+1. Presentation slides
+2. Reports
