@@ -200,16 +200,14 @@ This would mean that our ML could return very clear and distinct results (dry or
 
 ## Day 9 (26 Aug)
 ### Summary
-1. 
-> * 
-> * 
+1. Sawing of the acrylic board and fixing up the hard prototype 
 
 ### Task forward
-1. 
+1. Completion of hard prototype
 
 ## Day 10 (27 Aug)
 ### Summary
-1. 
+1. Assembling the hard prototype
 > * 
 > * 
 
