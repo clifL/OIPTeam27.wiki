@@ -197,3 +197,21 @@ This would mean that our ML could return very clear and distinct results (dry or
 
 ### Task forward
 1. Integration of the project
+
+## Day 9 (26 Aug)
+### Summary
+1. 
+> * 
+> * 
+
+### Task forward
+1. 
+
+## Day 10 (27 Aug)
+### Summary
+1. 
+> * 
+> * 
+
+### Task forward
+1. 
