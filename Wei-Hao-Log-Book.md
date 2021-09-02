@@ -89,3 +89,48 @@
 
 ### Gathering found
 1. There is a need for usage of interruption concept with the magnetic reed switch, in the event if the user opens the door knot, it should cease all activities (Drying, washing...etc.)
+
+
+## Day 9 (26 Aug)
+### Deliverables
+1. 
+
+### Gathering found
+1. 
+
+## Day 10 (27 Aug)
+### Deliverables
+1. 
+
+### Gathering found
+1. 
+
+
+## Day 11 (30 Aug)
+### Deliverables
+1. 
+
+### Gathering found
+1. 
+
+## Day 12 (31 Aug)
+### Deliverables
+1. 
+
+### Gathering found
+1. 
+
+## Day 13 (1 Sept)
+### Deliverables
+1. 
+
+### Gathering found
+1. 
+
+
+## Day 14 (2 Sept)
+### Deliverables
+1. 
+
+### Gathering found
+1. 
