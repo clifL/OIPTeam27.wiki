@@ -98,15 +98,19 @@
 ## Day 9 (26 Aug)
 ### Deliverables
 1. Sawing of acrylic sheets
-2. Hot glue acrylic sheets to form the compartment
+2. Hot glue acrylic sheets to form the hard prototype
+3. Touch up on program main logic code
 
 ### Gathering found
 1. Learned the proper way of sawing acrylic sheets
+2. Tkinter, GUI python library does not allow while loop as itself is already in a main loop
+3. Doing loops or time.sleep will result in the graphical user interface to hang unless implements multi-threaded or multiprocessing feature
 
 ## Day 10 (27 Aug)
 ### Deliverables
 1. Team done testing and video recording of 
 2. Gathered dataset from the hard prototype for machine learning - Support Vector Machine
+3. Worked on data visualization created various scatter plots (Temp vs Humidity), (Humidity vs Elapsed Time), (Temp vs Elapsed Time)...etc.
 
 ### Gathering found
 1. Learned the timing to wash, dry and sterilise syringes in an acrylic compartment
@@ -117,9 +121,10 @@
 ### Deliverables
 1. Filmed videos for Machine Learning, Graphical User Interface, Notifications and Safety Mechanism
 2. Getting started on video editing
+3. Familiarise with HD Movie Maker software 
 
 ### Gathering found
-1. N.A.
+1. Our team machine learning prediction is capable to produce the correct classification in less than a split second.
 
 ## Day 12 (31 Aug)
 ### Deliverables
@@ -153,9 +158,9 @@
 
 ## Day 15 (3 Sept)
 ### Deliverables
-1. Return of Components
-2. Report and Log book submission
+1. Return of hardware components
+2. Report and logbook submission
 
 ### Gathering found
 1. Understand the pros and cons of other team prototypes
-2. Inspired by other team prototypes, learned ways of improving existing prototype
+2. Inspired by other team prototypes, learned ways of improving the team's prototype
