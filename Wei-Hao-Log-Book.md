@@ -150,7 +150,7 @@
 
 ## Day 14 (2 Sept)
 ### Deliverables
-1. Wrapping up on Report Writing and Logbook
+1. Wrapping up on report writing and logbook
 
 ### Gathering found
 1. N.A.
