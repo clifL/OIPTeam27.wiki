@@ -99,7 +99,7 @@
 ### Deliverables
 1. Sawing of acrylic sheets
 2. Hot glue acrylic sheets to form the hard prototype
-3. Touch up on program main logic code
+3. Touch up on main program logic
 
 ### Gathering found
 1. Learned the proper way of sawing acrylic sheets
