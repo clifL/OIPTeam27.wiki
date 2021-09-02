@@ -81,6 +81,10 @@
 3. Saving of machine learning model via pickle library
 4. Wrap around of machine learning model to function
 
+### Gathering found
+1. Learned linear regression and multiple regression algorithms are not suitable for our dataset
+2. Learned from Professor Lawrence and scikit-learn webpage, support vector machine - SVC is the preferred algorithm to use 
+
 ## Day 8 (25 Aug)
 ### Deliverables
 1. Linked up magnetic reed switch
@@ -93,19 +97,22 @@
 
 ## Day 9 (26 Aug)
 ### Deliverables
-1. 
+1. Sawing of acrylic sheets
+2. Hot glue acrylic sheets to form the compartment
 
 ### Gathering found
-1. 
+1. Learned the proper way of sawing acrylic sheets
 
 ## Day 10 (27 Aug)
 ### Deliverables
-1. 
+1. Team done testing and video recording of 
+2. Gathered dataset from the hard prototype for machine learning - Support Vector Machine
 
 ### Gathering found
-1. 
+1. Learned the timing to wash, dry and sterilise syringes in an acrylic compartment
 
 
+# Week 3
 ## Day 11 (30 Aug)
 ### Deliverables
 1. Filmed videos for Machine Learning, Graphical User Interface, Notifications and Safety Mechanism
@@ -128,7 +135,7 @@
 1. Revamped GUI and ML Video
 2. Report writing - Budget Overview 
 3. Report writing - Computer Specification
-4. Dismantle prototype and return of equipment to engineering teammate
+4. Dismantled prototype and return of equipment to engineering teammate
 
 ### Gathering found
 1. Important key points need to be presence in the demonstration video (E.g. Safety, Space, Time, Ease of Usage...etc.)
