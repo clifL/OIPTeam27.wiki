@@ -108,8 +108,8 @@
 
 ## Day 11 (30 Aug)
 ### Deliverables
-1. 
-2. 
+1. Filmed videos for Machine Learning, Graphical User Interface, Notifications and Safety Mechanism
+2. Getting started on video editing
 
 ### Gathering found
 1. N.A.
@@ -117,7 +117,8 @@
 ## Day 12 (31 Aug)
 ### Deliverables
 1. Getting started on Report writing for CS portion
-2. Filming powerPoint presentation video
+2. Filming powerpoint presentation video
+3. Video edits for powerpoint presentation video
 
 ### Gathering found
 1. Team thought of a slogan for the video - 'iSplash, you rest'
@@ -131,7 +132,7 @@
 
 ### Gathering found
 1. Important key points need to be presence in the demonstration video (E.g. Safety, Space, Time, Ease of Usage...etc.)
-2. 
+2. Gained further insights from Professor James on the report writing
 
 
 
