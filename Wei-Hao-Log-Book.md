@@ -109,28 +109,45 @@
 ## Day 11 (30 Aug)
 ### Deliverables
 1. 
+2. 
 
 ### Gathering found
-1. 
+1. N.A.
 
 ## Day 12 (31 Aug)
 ### Deliverables
-1. 
+1. Getting started on Report writing for CS portion
+2. Filming powerPoint presentation video
 
 ### Gathering found
-1. 
+1. Team thought of a slogan for the video - 'iSplash, you rest'
 
 ## Day 13 (1 Sept)
 ### Deliverables
-1. 
+1. Revamped GUI and ML Video
+2. Report writing - Budget Overview 
+3. Report writing - Computer Specification
+4. Dismantle prototype and return of equipment to engineering teammate
 
 ### Gathering found
-1. 
+1. Important key points need to be presence in the demonstration video (E.g. Safety, Space, Time, Ease of Usage...etc.)
+2. 
+
 
 
 ## Day 14 (2 Sept)
 ### Deliverables
-1. 
+1. Wrapping up on Report Writing and Logbook
 
 ### Gathering found
-1. 
+1. N.A.
+
+
+## Day 15 (3 Sept)
+### Deliverables
+1. Return of Components
+2. Report and Log book submission
+
+### Gathering found
+1. Understand the pros and cons of other team prototypes
+2. Inspired by other team prototypes, learned ways of improving existing prototype
